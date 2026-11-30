@@ -1,0 +1,40 @@
+:root {
+  --bg: #07080c;
+  --bg-elev: #12161f;
+  --bg-card: #161b27;
+  --bg-input: #0d1118;
+  --line: rgba(224, 184, 78, 0.22);
+  --line-strong: rgba(224, 184, 78, 0.45);
+  --gold: #e0b84e;
+  --gold-2: #f3d27a;
+  --gold-dim: #9a7a2c;
+  --text: #f3efe6;
+  --muted: #9aa3b5;
+  --online: #3ee0b0;
+  --offline: #8b93a7;
+  --danger: #ff7a7a;
+  --ok: #8be0b0;
+  --shadow: 0 18px 40px rgba(0, 0, 0, 0.45);
+  --radius: 16px;
+  --font-sans: var(--font-be-vietnam), 'Be Vietnam Pro', 'Segoe UI', sans-serif;
+  --font-display: var(--font-orbitron), Orbitron, sans-serif;
+}
+
+* { box-sizing: border-box; }
+
+html, body {
+  margin: 0;
+  min-height: 100%;
+  background: var(--bg);
+  color: var(--text);
+  font-family: var(--font-sans);
+  font-size: 16px;
+  line-height: 1.55;
+}
+
+a { color: var(--gold-2); text-decoration: none; }
+a:hover { text-decoration: underline; }
+
+button, input, select { font: inherit; color: inherit; }
+
+::selection { background: rgba(224, 184, 78, 0.35); }
