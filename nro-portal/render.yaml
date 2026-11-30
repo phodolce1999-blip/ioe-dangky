@@ -1,0 +1,16 @@
+services:
+  - type: web
+    name: nro-portal
+    runtime: node
+    plan: free
+    region: singapore
+    rootDir: nro-portal
+    buildCommand: npm install && npm run build
+    startCommand: npm start
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - key: NODE_VERSION
+        value: "22"
+      - key: SESSION_SECRET
+        generateValue: true
